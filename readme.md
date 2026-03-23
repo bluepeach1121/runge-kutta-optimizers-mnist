@@ -44,13 +44,13 @@ $$
 Classical AdaGrad uses
 
 $$
-A_n(\theta) = \left( \epsilon + \operatorname{diag} G_n \right)^{-1/2},
+A_n(\theta) = \left( \epsilon + \mathrm{diag} G_n \right)^{-1/2},
 $$
 
 but the paper proposes the modified preconditioner
 
 $$
-A_n'(\theta) = \left( 1 + \operatorname{diag} G_n \right)^{-1/2},
+A_n'(\theta) = \left( 1 + \mathrm{diag} G_n \right)^{-1/2},
 $$
 
 which is the version used here. The motivation is largely geometric: preconditioning smooths the local metric seen by the gradient flow, scales the eigenvalue appropraitely and clean up near-linear dependance.
